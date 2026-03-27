@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRUD de Alunos</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="painel formulario">
+        <p class="eyebrow">Cadastro escolar</p>
+        <h1>Gerencie alunos</h1>
+        <p class="descricao">
+          Cadastre, edite e exclua alunos usando o formulario ao lado da lista.
+        </p>
+
+        <form id="aluno-form">
+          <input type="hidden" id="aluno-id" />
+
+          <label for="nome">Nome</label>
+          <input id="nome" type="text" placeholder="Digite o nome do aluno" required />
+
+          <label for="idade">Idade</label>
+          <input id="idade" type="number" min="0" placeholder="Digite a idade" required />
+
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="Digite o email" required />
+
+          <label for="telefone">Telefone</label>
+          <input id="telefone" type="text" placeholder="Digite o telefone" required />
+
+          <div class="acoes-form">
+            <button id="salvar-btn" type="submit">Cadastrar aluno</button>
+            <button id="cancelar-btn" type="button" class="secundario hidden">
+              Cancelar edicao
+            </button>
+          </div>
+        </form>
+
+        <p id="mensagem" class="mensagem"></p>
+      </section>
+
+      <section class="painel listagem">
+        <div class="topo-listagem">
+          <div>
+            <p class="eyebrow">Registros</p>
+            <h2>Alunos cadastrados</h2>
+          </div>
+          <button id="recarregar-btn" type="button" class="secundario">Atualizar</button>
+        </div>
+
+        <div id="lista-alunos" class="cards-alunos"></div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+  </html>
